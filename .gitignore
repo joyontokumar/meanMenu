@@ -1,2 +1,4 @@
 
 config.codekit
+config.bat
+node_modules
